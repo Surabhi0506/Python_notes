@@ -163,3 +163,6 @@ Delegation:
 one object passes(delegates) a task to another object instead of doing it itself.
 often used to reuse functionality w/o inheritance 
 represents has-a relation.
+
+Container Class:
+Holds(conains) other objects, often in a list, dict, or other collection.
