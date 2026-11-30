@@ -165,4 +165,4 @@ often used to reuse functionality w/o inheritance
 represents has-a relation.
 
 Container Class:
-Holds(conains) other objects, often in a list, dict, or other collection.
+Holds(conains) other objects, often in a list, dict, tuple or other collection
