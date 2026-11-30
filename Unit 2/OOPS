@@ -146,3 +146,15 @@ commonly overloaded operators: 1. Arithmetic
                                3. Unary
                                4. Container
 Logical and identity operators cannot be overloaded because it returns boolean value.
+
+**Q-What is @
+**Q-What is decorator
+
+Static Method:
+Neither access instance nor class variable.
+logic does not depend on variable(arguments passed).
+when value is not concerned, operation is concerned.
+cannot access class variable directly.
+cannot access instance variable directly.
+
+**decorators are only used in class and static.
