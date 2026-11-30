@@ -134,3 +134,15 @@ Class.mro() - SYNTAX
 
 Using super() in Multiple Inheritance:
 The super() function is used by child class to call a method from parent class. If you use super() in a method in case of multiple inheritance
+
+Operator Overloading:
+Enables the same operator to perform different actions depending on type of object it operates on.
+Python uses magic(dunder method)
++ : __add__()
+- : __sub__()
+
+commonly overloaded operators: 1. Arithmetic
+                               2. Comparison
+                               3. Unary
+                               4. Container
+Logical and identity operators cannot be overloaded because it returns boolean value.
