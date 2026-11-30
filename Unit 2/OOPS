@@ -158,3 +158,8 @@ cannot access class variable directly.
 cannot access instance variable directly.
 
 **decorators are only used in class and static.
+
+Delegation:
+one object passes(delegates) a task to another object instead of doing it itself.
+often used to reuse functionality w/o inheritance 
+represents has-a relation.
