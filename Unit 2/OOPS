@@ -166,3 +166,4 @@ represents has-a relation.
 
 Container Class:
 Holds(conains) other objects, often in a list, dict, tuple or other collection
+Like 1:N, one class can hold many objects.
