@@ -3,3 +3,5 @@ Advantages of NumPy:
 2. It provides supporting functions.
 3. Arrays are frequently used in data science.
 4. NumPy arrays are stored in one continuous place in memory unlike lists.
+
+Multidimensional support: Arrays can have any number of dimensions

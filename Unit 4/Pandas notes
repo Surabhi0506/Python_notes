@@ -1,0 +1,8 @@
+Pandas is an open source library built on top of NumPy and is used for data manipulation.
+It introduces data structures like DataFrame ans Series that make working with structured data more efficient.
+
+Primary Data Structures:
+Pandas revolves around two primary data structures:
+1. Series: A one-dimensional labeled array capable of holding any data type (integers,strings,etc)
+2. DataFrame: A two-dimensional data structure much like a table in a database or a spreadsheet, with rows and columns.
+It is the most commonly used structure for data handling and is central to most data projects.
